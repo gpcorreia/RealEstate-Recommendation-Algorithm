@@ -1,0 +1,122 @@
+=============================================
+📅 NEW EXECUTION: 2025-05-04 17:10:45
+🔍 TESTS REPORT - RANDOM FOREST WITH LEAVE-ONE-OUT
+
+
+🔁 LEAVE-ONE-OUT VALIDATION:
+ Total oportunidades avaliadas: 107
+ 📌 MEAN ACCURACY: 0.72
+ 📌 PRECISION (classe 1): 0.719
+ 📌 RECALL (classe 1): 0.793
+ 📌 F1-SCORE (classe 1): 0.754
+
+📊 K-FOLD CROSS VALIDATION:
+ - FOLD USED: 5
+ - MEAN ACCURACY: 0.719
+ - PRECISION (classe 1): 0.719
+ - RECALL (classe 1): 0.793
+ - F1-SCORE (classe 1): 0.754
+
+TRAIN DISTRIBUITON:[39 47]
+TEST DISTRIBUITON:[49 58]
+
+🔮 NEW opportunity PREDICT
+✅ PROB. BEING ACCEPTED: 0.62
+❌ PROB. BEING REJECTED: 0.38
+🟢 **FINAL RESULT:** ACCEPTED
+📋 5 MOST SIMILAR OPPORTUNITIES: - opportunities_id    564be53e-b54c-400e-8e79-e7db5a49b70c
+name                                        R. GARCIA 77
+Name: 3, dtype: object
+ - opportunities_id    b3085880-cc40-4ec3-9637-0713813a590d
+name                             ACCESO DE NÉSTOR DUR 70
+Name: 58, dtype: object
+ - opportunities_id    4d2e1200-e023-4a52-ba3a-a904e3f73537
+name                                        HALL HILL 99
+Name: 28, dtype: object
+ - opportunities_id    588c9fa7-56c4-4142-95f6-4e527a91f52c
+name                                    DEBORAH RAPID 66
+Name: 14, dtype: object
+ - opportunities_id    845dc816-71b6-4e55-8dd9-a247e465193b
+name                                      AV LOURENÇO 06
+Name: 43, dtype: object
+=============================================
+
+=============================================
+📅 NEW EXECUTION: 2025-05-04 17:12:29
+🔍 TESTS REPORT - RANDOM FOREST WITH LEAVE-ONE-OUT
+
+
+🔁 LEAVE-ONE-OUT VALIDATION:
+ Total oportunidades avaliadas: 107
+ 📌 MEAN ACCURACY: 0.72
+ 📌 PRECISION (classe 1): 0.726
+ 📌 RECALL (classe 1): 0.776
+ 📌 F1-SCORE (classe 1): 0.75
+
+📊 K-FOLD CROSS VALIDATION:
+ - FOLD USED: 5
+ - MEAN ACCURACY: 0.719
+ - PRECISION (classe 1): 0.719
+ - RECALL (classe 1): 0.793
+ - F1-SCORE (classe 1): 0.754
+
+TRAIN DISTRIBUITON:[39 47]
+TEST DISTRIBUITON:[49 58]
+
+🔮 NEW opportunity PREDICT
+✅ PROB. BEING ACCEPTED: 0.62
+❌ PROB. BEING REJECTED: 0.38
+🟢 **FINAL RESULT:** ACCEPTED
+📋 5 MOST SIMILAR OPPORTUNITIES: - opportunities_id    564be53e-b54c-400e-8e79-e7db5a49b70c
+name                                        R. GARCIA 77
+Name: 3, dtype: object
+ - opportunities_id    b3085880-cc40-4ec3-9637-0713813a590d
+name                             ACCESO DE NÉSTOR DUR 70
+Name: 58, dtype: object
+ - opportunities_id    4d2e1200-e023-4a52-ba3a-a904e3f73537
+name                                        HALL HILL 99
+Name: 28, dtype: object
+ - opportunities_id    588c9fa7-56c4-4142-95f6-4e527a91f52c
+name                                    DEBORAH RAPID 66
+Name: 14, dtype: object
+ - opportunities_id    845dc816-71b6-4e55-8dd9-a247e465193b
+name                                      AV LOURENÇO 06
+Name: 43, dtype: object
+=============================================
+
+=============================================
+📅 NEW EXECUTION: 2025-05-04 21:10:58
+🔍 RELATÓRIO DE TESTES - RANDOM FOREST COM LEAVE-ONE-OUT
+
+
+🔁 LEAVE-ONE-OUT VALIDATION:
+ Total oportunidades avaliadas: 16
+ 📌 MEAN ACCURACY: 0.75
+ 📌 PRECISION (classe 1): 0.8
+ 📌 RECALL (classe 1): 0.8
+ 📌 F1-SCORE (classe 1): 0.8
+
+📊 K-FOLD CROSS VALIDATION:
+ - FOLD USED: 5
+ - MEAN ACCURACY: 0
+=============================================
+📅 NEW EXECUTION: 2025-05-04 21:11:54
+🔍 RELATÓRIO DE TESTES - RANDOM FOREST COM LEAVE-ONE-OUT
+
+
+🔁 LEAVE-ONE-OUT VALIDATION:
+ Total oportunidades avaliadas: 16
+ 📌 MEAN ACCURACY: 0.75
+ 📌 PRECISION (classe 1): 0.8
+ 📌 RECALL (classe 1): 0.8
+ 📌 F1-SCORE (classe 1): 0.8
+
+TRAIN DISTRIBUITON:[6 9]
+TEST DISTRIBUITON:[ 6 10]
+
+🔮 NEW opportunity PREDICT
+✅ PROB. BEING ACCEPTED: 0.40
+❌ PROB. BEING REJECTED: 0.60
+🟢 **FINAL RESULT:** REJECTED
+📋 5 MOST SIMILAR OPPORTUNITIES:=============================================
+

@@ -1,0 +1,143 @@
+SMOTE + LOO (oportunidade menos similar)
+=============================================
+📅 NEW EXECUTION: 2025-05-02 10:49:18
+🔍 RELATÓRIO DE TESTES - RANDOM FOREST COM LEAVE-ONE-OUT
+
+
+🔁 LEAVE-ONE-OUT VALIDATION:
+ Total oportunidades avaliadas: 16
+ 📌 MEAN ACCURACY: 0.75
+ 📌 PRECISION (classe 1): 0.8
+ 📌 RECALL (classe 1): 0.8
+ 📌 F1-SCORE (classe 1): 0.8
+
+TRAIN DISTRIBUITON:[6 9]
+TEST DISTRIBUITON:[ 6 10]
+
+🔮 NEW opportunity PREDICT
+✅ PROB. BEING ACCEPTED: 0.40
+❌ PROB. BEING REJECTED: 0.60
+🟢 **FINAL RESULT:** REJECTED
+📋 5 MOST SIMILAR OPPORTUNITIES:=============================================
+
+
+LOO (oportunidade menos similar)
+=============================================
+📅 NEW EXECUTION: 2025-05-02 10:50:02
+🔍 RELATÓRIO DE TESTES - RANDOM FOREST COM LEAVE-ONE-OUT
+
+
+🔁 LEAVE-ONE-OUT VALIDATION:
+ Total oportunidades avaliadas: 16
+ 📌 MEAN ACCURACY: 0.688
+ 📌 PRECISION (classe 1): 0.727
+ 📌 RECALL (classe 1): 0.8
+ 📌 F1-SCORE (classe 1): 0.762
+
+TRAIN DISTRIBUITON:[6 9]
+TEST DISTRIBUITON:[ 6 10]
+
+🔮 NEW opportunity PREDICT
+✅ PROB. BEING ACCEPTED: 0.49
+❌ PROB. BEING REJECTED: 0.51
+🟢 **FINAL RESULT:** REJECTED
+📋 5 MOST SIMILAR OPPORTUNITIES:=============================================
+
+3b5b4677-05d5-4aa6-9f9f-ee4aa59f04c5
+
+
+
+
+
+
+
+
+
+=============================================
+📅 NEW EXECUTION: 2025-05-02 16:36:37
+🔍 TESTS REPORT - RANDOM FOREST WITH LEAVE-ONE-OUT
+
+
+🔁 LEAVE-ONE-OUT VALIDATION:
+ Total oportunidades avaliadas: 107
+ 📌 MEAN ACCURACY: 0.701
+ 📌 PRECISION (classe 1): 0.703
+ 📌 RECALL (classe 1): 0.776
+ 📌 F1-SCORE (classe 1): 0.738
+
+📊 K-FOLD CROSS VALIDATION:
+ - FOLD USED: 5
+ - MEAN ACCURACY: 0.72
+ - PRECISION (classe 1): 0.741
+ - RECALL (classe 1): 0.741
+ - F1-SCORE (classe 1): 0.741
+
+TRAIN DISTRIBUITON:[39 47]
+TEST DISTRIBUITON:[49 58]
+
+🔮 NEW opportunity PREDICT
+✅ PROB. BEING ACCEPTED: 0.63
+❌ PROB. BEING REJECTED: 0.37
+🟢 **FINAL RESULT:** ACCEPTED
+📋 5 MOST SIMILAR OPPORTUNITIES: - opportunities_id    1b3865b2-8093-11e8-b6e9-005056010568
+name                             CALLEJÓN DE ÉDGAR SA 43
+Name: 39, dtype: object
+ - opportunities_id    0431967e-9fe6-11ec-ace4-ad5f5eb4f390
+name                             GLORIETA SERAFINA LO 46
+Name: 29, dtype: object
+ - opportunities_id    bba5631a-3d21-11e9-969e-005056010568
+name                                     SHELLY FIELD 61
+Name: 57, dtype: object
+ - opportunities_id    d87bcddc-a31d-11e9-a561-005056010568
+name                                    MICHELLE VIEW 60
+Name: 60, dtype: object
+ - opportunities_id    c04b3bde-80c8-11e9-b999-005056010568
+name                                    DAVID VIADUCT 68
+Name: 63, dtype: object
+
+[[('c67c094e-8ba4-11e8-be65-005056010568', 'Aníbal Macedo')]]
+=============================================
+
+=============================================
+📅 NEW EXECUTION: 2025-05-02 16:40:19
+🔍 TESTS REPORT - RANDOM FOREST WITH LEAVE-ONE-OUT
+
+
+🔁 LEAVE-ONE-OUT VALIDATION:
+ Total oportunidades avaliadas: 107
+ 📌 MEAN ACCURACY: 0.701
+ 📌 PRECISION (classe 1): 0.71
+ 📌 RECALL (classe 1): 0.759
+ 📌 F1-SCORE (classe 1): 0.733
+
+📊 K-FOLD CROSS VALIDATION:
+ - FOLD USED: 5
+ - MEAN ACCURACY: 0.72
+ - PRECISION (classe 1): 0.741
+ - RECALL (classe 1): 0.741
+ - F1-SCORE (classe 1): 0.741
+
+TRAIN DISTRIBUITON:[39 47]
+TEST DISTRIBUITON:[49 58]
+
+🔮 NEW opportunity PREDICT
+✅ PROB. BEING ACCEPTED: 0.63
+❌ PROB. BEING REJECTED: 0.37
+🟢 **FINAL RESULT:** ACCEPTED
+📋 5 MOST SIMILAR OPPORTUNITIES: - opportunities_id    1b3865b2-8093-11e8-b6e9-005056010568
+name                             CALLEJÓN DE ÉDGAR SA 43
+Name: 39, dtype: object
+ - opportunities_id    0431967e-9fe6-11ec-ace4-ad5f5eb4f390
+name                             GLORIETA SERAFINA LO 46
+Name: 29, dtype: object
+ - opportunities_id    bba5631a-3d21-11e9-969e-005056010568
+name                                     SHELLY FIELD 61
+Name: 57, dtype: object
+ - opportunities_id    d87bcddc-a31d-11e9-a561-005056010568
+name                                    MICHELLE VIEW 60
+Name: 60, dtype: object
+ - opportunities_id    c04b3bde-80c8-11e9-b999-005056010568
+name                                    DAVID VIADUCT 68
+Name: 63, dtype: object
+
+[[('c67c094e-8ba4-11e8-be65-005056010568', 'Aníbal Macedo')]]
